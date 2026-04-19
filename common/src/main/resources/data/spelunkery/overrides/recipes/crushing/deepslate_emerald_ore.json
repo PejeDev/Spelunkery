@@ -1,10 +1,4 @@
 {
-  "conditions": [
-    {
-      "modid": "create",
-      "type": "forge:mod_loaded"
-    }
-  ],
   "type": "create:crushing",
   "ingredients": [
     {
@@ -13,20 +7,26 @@
   ],
   "results": [
     {
-      "item": "spelunkery:rough_emerald"
+      "id": "spelunkery:rough_emerald"
     },
     {
-      "item": "spelunkery:rough_emerald",
-      "chance": 0.75
+      "chance": 0.75,
+      "id": "spelunkery:rough_emerald"
     },
     {
-      "item": "create:experience_nugget",
-      "chance": 0.75
+      "chance": 0.75,
+      "id": "create:experience_nugget"
     },
     {
-      "item": "minecraft:cobbled_deepslate",
-      "chance": 0.125
+      "chance": 0.125,
+      "id": "minecraft:cobbled_deepslate"
     }
   ],
-  "processingTime": 350
+  "processing_time": 350,
+  "neoforge:conditions": [
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
+    }
+  ]
 }

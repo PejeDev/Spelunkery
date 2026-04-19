@@ -1,10 +1,4 @@
 {
-  "conditions": [
-    {
-      "modid": "create",
-      "type": "forge:mod_loaded"
-    }
-  ],
   "type": "create:crushing",
   "ingredients": [
     {
@@ -13,25 +7,31 @@
   ],
   "results": [
     {
-      "item": "minecraft:flint",
-      "chance": 0.25
+      "chance": 0.25,
+      "id": "minecraft:flint"
     },
     {
-      "item": "spelunkery:raw_gold_nugget",
-      "chance": 0.1
+      "chance": 0.1,
+      "id": "spelunkery:raw_gold_nugget"
     },
     {
-      "item": "spelunkery:raw_copper_nugget",
-      "chance": 0.1
+      "chance": 0.1,
+      "id": "spelunkery:raw_copper_nugget"
     },
     {
-      "item": "spelunkery:raw_zinc_nugget",
-      "chance": 0.1
+      "chance": 0.1,
+      "id": "spelunkery:raw_zinc_nugget"
     },
     {
-      "item": "spelunkery:raw_iron_nugget",
-      "chance": 0.1
+      "chance": 0.1,
+      "id": "spelunkery:raw_iron_nugget"
     }
   ],
-  "processingTime": 350
+  "processing_time": 350,
+  "neoforge:conditions": [
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
+    }
+  ]
 }

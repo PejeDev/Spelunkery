@@ -1,10 +1,4 @@
 {
-  "conditions": [
-    {
-      "modid": "create",
-      "type": "forge:mod_loaded"
-    }
-  ],
   "type": "create:crushing",
   "ingredients": [
     {
@@ -13,21 +7,27 @@
   ],
   "results": [
     {
-      "item": "spelunkery:rough_diamond",
-      "count": 2
+      "count": 2,
+      "id": "spelunkery:rough_diamond"
     },
     {
-      "item": "spelunkery:rough_diamond",
-      "chance": 0.25
+      "chance": 0.25,
+      "id": "spelunkery:rough_diamond"
     },
     {
-      "item": "create:experience_nugget",
-      "chance": 0.75
+      "chance": 0.75,
+      "id": "create:experience_nugget"
     },
     {
-      "item": "minecraft:basalt",
-      "chance": 0.125
+      "chance": 0.125,
+      "id": "minecraft:basalt"
     }
   ],
-  "processingTime": 450
+  "processing_time": 450,
+  "neoforge:conditions": [
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
+    }
+  ]
 }

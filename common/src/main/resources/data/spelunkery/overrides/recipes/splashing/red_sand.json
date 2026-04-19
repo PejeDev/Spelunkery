@@ -1,10 +1,4 @@
 {
-  "conditions": [
-    {
-      "modid": "create",
-      "type": "forge:mod_loaded"
-    }
-  ],
   "type": "create:splashing",
   "ingredients": [
     {
@@ -13,13 +7,19 @@
   ],
   "results": [
     {
-      "item": "spelunkery:raw_gold_nugget",
       "count": 3,
-      "chance": 0.125
+      "chance": 0.125,
+      "id": "spelunkery:raw_gold_nugget"
     },
     {
-      "item": "minecraft:dead_bush",
-      "chance": 0.05
+      "chance": 0.05,
+      "id": "minecraft:dead_bush"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
     }
   ]
 }

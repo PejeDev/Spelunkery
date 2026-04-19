@@ -1,10 +1,4 @@
 {
-  "conditions": [
-    {
-      "modid": "create",
-      "type": "forge:mod_loaded"
-    }
-  ],
   "type": "create:crushing",
   "ingredients": [
     {
@@ -13,13 +7,19 @@
   ],
   "results": [
     {
-      "item": "create:crushed_raw_copper",
-      "chance": 0.8
+      "chance": 0.8,
+      "id": "create:crushed_raw_copper"
     },
     {
-      "item": "spelunkery:raw_copper_nugget",
-      "chance": 0.8
+      "chance": 0.8,
+      "id": "spelunkery:raw_copper_nugget"
     }
   ],
-  "processingTime": 250
+  "processing_time": 250,
+  "neoforge:conditions": [
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
+    }
+  ]
 }

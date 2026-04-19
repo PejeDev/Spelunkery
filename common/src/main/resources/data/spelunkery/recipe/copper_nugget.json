@@ -1,13 +1,4 @@
 {
-  "conditions": [
-    {
-      "type": "forge:not",
-      "value": {
-        "modid": "create",
-        "type": "forge:mod_loaded"
-      }
-    }
-  ],
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
@@ -17,5 +8,14 @@
   "result": {
     "id": "spelunkery:copper_nugget",
     "count": 9
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "create",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ]
 }

@@ -1,10 +1,4 @@
 {
-  "conditions": [
-    {
-      "modid": "create",
-      "type": "forge:mod_loaded"
-    }
-  ],
   "type": "create:crushing",
   "ingredients": [
     {
@@ -13,13 +7,19 @@
   ],
   "results": [
     {
-      "item": "create:crushed_raw_zinc",
-      "chance": 0.3
+      "chance": 0.3,
+      "id": "create:crushed_raw_zinc"
     },
     {
-      "item": "spelunkery:raw_zinc_nugget",
-      "chance": 0.3
+      "chance": 0.3,
+      "id": "spelunkery:raw_zinc_nugget"
     }
   ],
-  "processingTime": 250
+  "processing_time": 250,
+  "neoforge:conditions": [
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
+    }
+  ]
 }

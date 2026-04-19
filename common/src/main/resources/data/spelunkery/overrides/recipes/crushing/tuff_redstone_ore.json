@@ -1,10 +1,4 @@
 {
-  "conditions": [
-    {
-      "modid": "create",
-      "type": "forge:mod_loaded"
-    }
-  ],
   "type": "create:crushing",
   "ingredients": [
     {
@@ -13,21 +7,27 @@
   ],
   "results": [
     {
-      "item": "spelunkery:rough_cinnabar",
-      "count": 3
+      "count": 3,
+      "id": "spelunkery:rough_cinnabar"
     },
     {
-      "item": "spelunkery:rough_cinnabar",
-      "chance": 0.75
+      "chance": 0.75,
+      "id": "spelunkery:rough_cinnabar"
     },
     {
-      "item": "create:experience_nugget",
-      "chance": 0.75
+      "chance": 0.75,
+      "id": "create:experience_nugget"
     },
     {
-      "item": "minecraft:tuff",
-      "chance": 0.125
+      "chance": 0.125,
+      "id": "minecraft:tuff"
     }
   ],
-  "processingTime": 250
+  "processing_time": 250,
+  "neoforge:conditions": [
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
+    }
+  ]
 }

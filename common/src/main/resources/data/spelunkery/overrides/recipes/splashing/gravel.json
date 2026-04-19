@@ -1,10 +1,4 @@
 {
-  "conditions": [
-    {
-      "modid": "create",
-      "type": "forge:mod_loaded"
-    }
-  ],
   "type": "create:splashing",
   "ingredients": [
     {
@@ -13,12 +7,18 @@
   ],
   "results": [
     {
-      "item": "minecraft:flint",
-      "chance": 0.25
+      "chance": 0.25,
+      "id": "minecraft:flint"
     },
     {
-      "item": "spelunkery:raw_iron_nugget",
-      "chance": 0.125
+      "chance": 0.125,
+      "id": "spelunkery:raw_iron_nugget"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
     }
   ]
 }
