@@ -34,7 +34,13 @@ public class ModCreativeTabs {
 
 
     public static void registerItemsToTabs(RegHelper.ItemToTabEvent e) {
-        ADDED_ITEMS.clear();
+        // Intentionally NOT clearing ADDED_ITEMS: the event can fire multiple
+        // times for the same tab (CreativeModeInventoryScreen#tryRebuildTabContents
+        // re-enters buildContents via Simulated's creative_tab_sections mixin on
+        // first Creative screen open), and a per-call clear causes duplicate
+        // addAfter() calls for each item -> NeoForge's tab list throws
+        // IllegalArgumentException "already exists in the tab's list".
+        // Persisting the dedup set across calls prevents the double-add.
 
         if (CommonConfigs.ENABLE_MORES.get()) {
             if (PlatHelper.isModLoaded("create")) {
